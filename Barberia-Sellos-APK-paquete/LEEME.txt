@@ -1,5 +1,0 @@
-1. Crea cuenta gratis en github.com y un repositorio nuevo (ej. barberia-sellos).
-2. Sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github).
-3. Entra a la pestana "Actions" -> "Construir APK". Espera ~5 min.
-4. Abre la ejecucion terminada y descarga "Sellos-APK" (zip con app-debug.apk).
-5. Pasa el APK al celular e instalalo (permite "instalar apps desconocidas").
