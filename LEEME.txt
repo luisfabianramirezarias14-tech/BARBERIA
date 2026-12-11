@@ -3,3 +3,4 @@
 3. Entra a la pestana "Actions" -> "Construir APK". Espera ~5 min.
 4. Abre la ejecucion terminada y descarga "Sellos-APK" (zip con app-debug.apk).
 5. Pasa el APK al celular e instalalo (permite "instalar apps desconocidas").
+a
